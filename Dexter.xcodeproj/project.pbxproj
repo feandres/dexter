@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		801957102FAA5FFA00F96CFA /* README.md in Sources */ = {isa = PBXBuildFile; fileRef = 8019570F2FAA5FF500F96CFA /* README.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		80089B952FAA46E0002980D6 /* Dexter.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Dexter.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8019570F2FAA5FF500F96CFA /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		80089B8C2FAA46E0002980D6 = {
 			isa = PBXGroup;
 			children = (
+				8019570F2FAA5FF500F96CFA /* README.md */,
 				80089B972FAA46E0002980D6 /* Dexter */,
 				80089B962FAA46E0002980D6 /* Products */,
 			);
@@ -94,6 +100,8 @@
 			);
 			mainGroup = 80089B8C2FAA46E0002980D6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 80089B962FAA46E0002980D6 /* Products */;
 			projectDirPath = "";
@@ -119,6 +127,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				801957102FAA5FFA00F96CFA /* README.md in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
